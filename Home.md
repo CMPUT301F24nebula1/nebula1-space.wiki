@@ -2,4 +2,8 @@ Welcome to the nebula1-space wiki!
 
 ### Project Part 2 -- Preparation
 
+* [Project Backlog](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/08a7cd61279d520c9b8275dd0f59380e6df2523f/doc/Product%20Backlog.pdf)
+
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24nebula1/nebula1-space/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+
+* [CRC Cards]()

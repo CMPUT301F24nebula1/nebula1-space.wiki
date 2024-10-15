@@ -1,5 +1,5 @@
 # Storyboard
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/08a7cd61279d520c9b8275dd0f59380e6df2523f/StoryBoards/v2.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/e50a8378544c213331bb9bbdb5d8f397b5b9e1c5/StoryBoards/v3.png)
 ___
 
 # UI Mockup & Requirements

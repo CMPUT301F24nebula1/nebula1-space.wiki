@@ -81,6 +81,32 @@ ___
 ## Organizer Poster
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/08a7cd61279d520c9b8275dd0f59380e6df2523f/UI_Mockups/Organizer/Organizer_Poster_v1.png)
 * US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants.
-* As an organizer I want to update an event poster to provide visual information to entrants.
+* US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
 
 ___
+## Admin Homepage
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_homepagev2.png)
+
+___
+## Admin Event Edit
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_eventEditV2.png)
+* US 03.01.01 As an administrator, I want to be able to remove events.
+* US 03.04.01 As an administrator, I want to be able to browse events.
+
+___
+## Admin Image Edit
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_imagesEdit.png)
+* US 03.03.01 As an administrator, I want to be able to remove images.
+* US 03.06.01 As an administrator, I want to be able to browse images.
+
+___
+## Admin Profile
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_profileV1.png)
+* US 03.02.01 As an administrator, I want to be able to remove profiles.
+* US 03.03.01 As an administrator, I want to be able to remove images.
+* US 03.05.01 As an administrator, I want to be able to browse profiles.
+
+___
+## Admin QR Code
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_qrCodeListV2.png)
+* US 03.03.02 As an administrator, I want to be able to remove hashed QR code data.

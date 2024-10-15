@@ -6,4 +6,4 @@ Welcome to the nebula1-space wiki!
 
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24nebula1/nebula1-space/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
-* [CRC Cards]()
+* [CRC Cards](https://github.com/CMPUT301F24nebula1/nebula1-space/tree/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/crc%20card)

@@ -40,12 +40,9 @@ ___
 ___
 
 # Organizer
-## Event Edit
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_EventEdit_v3.png)
-* US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
-* US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants.
-* US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
-* US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
+## Event View
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_EventView_v2.png)
+* neoki fix these
 
 ___
 ## Event List

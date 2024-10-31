@@ -3,6 +3,7 @@
 ___
 
 # UI Mockup & Requirements
+# Entrant
 ## Homepage
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Entrant/Entrant_Homepage_v6.png)
 * US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code.
@@ -37,6 +38,8 @@ ___
 * US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
 * US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
 ___
+
+# Organizer
 ## Event Edit
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_EventEdit_v3.png)
 * US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.

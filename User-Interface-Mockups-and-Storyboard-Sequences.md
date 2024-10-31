@@ -28,7 +28,7 @@ ___
 * US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation.
 ___
 ## Class List
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Entrant/Entrant_ClassList_v3.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_EventList_v3.png)
 * No user story exactly corresponding to this one, while it's necessary to enhance the experience for an entrant.
 ___
 ## Lottery Notification

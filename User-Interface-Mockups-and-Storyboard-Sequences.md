@@ -74,8 +74,9 @@ ___
 ___
 ## Event Participants
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_ParticipantList_v3.png)
-* US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list.
-* US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply.
+* US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply
+* US 02.06.02 As an organizer I want to see a list of all the cancelled entrants
+* US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event
 
 ___
 ## Organizer Poster

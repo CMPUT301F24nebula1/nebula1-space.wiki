@@ -42,7 +42,7 @@ ___
 # Organizer
 ## Event View
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_EventView_v2.png)
-* neoki fix these
+* US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list 
 
 ___
 ## Event List
@@ -52,11 +52,18 @@ ___
 ___
 ## Event Edit
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_EventEdit_v3.png)
+* US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
+* US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database event edit
 * US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list.
+* US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
+* US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list
+* US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants
+* US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants
 * US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply.
 * US 02.06.02 As an organizer I want to see a list of all the cancelled entrants.
 * US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event.
 * US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event.
+
 
 ___
 ## Facility Homepage
@@ -77,9 +84,12 @@ ___
 ___
 ## Event Participants
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_ParticipantList_v3.png)
+* US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list 
+* US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from
 * US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply
 * US 02.06.02 As an organizer I want to see a list of all the cancelled entrants
 * US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event
+* US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event
 
 ___
 ## Admin Homepage

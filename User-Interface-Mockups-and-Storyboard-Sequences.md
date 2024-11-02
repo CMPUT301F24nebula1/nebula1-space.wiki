@@ -82,12 +82,6 @@ ___
 * US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event
 
 ___
-## Organizer Poster
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/08a7cd61279d520c9b8275dd0f59380e6df2523f/UI_Mockups/Organizer/Organizer_Poster_v1.png)
-* US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants.
-* US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
-
-___
 ## Admin Homepage
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_homepagev2.png)
 

@@ -82,7 +82,7 @@ ___
 
 ___
 ## Event Participants
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_ParticipantList_v3.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_ParticipantList_v4.png)
 * US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list 
 * US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from
 * US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply

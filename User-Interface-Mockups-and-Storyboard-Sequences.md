@@ -107,24 +107,24 @@ ___
 
 ___
 ## Admin Event Edit
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_eventEditV2.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Admin/admin_eventEdit_v3.png)
 * US 03.01.01 As an administrator, I want to be able to remove events.
 * US 03.04.01 As an administrator, I want to be able to browse events.
 
 ___
 ## Admin Image Edit
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_imagesEdit.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Admin/admin_imageEdit_v3.png)
 * US 03.03.01 As an administrator, I want to be able to remove images.
 * US 03.06.01 As an administrator, I want to be able to browse images.
 
 ___
 ## Admin Profile
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_profileV1.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Admin/admin_profileEdit_v3.png)
 * US 03.02.01 As an administrator, I want to be able to remove profiles.
 * US 03.03.01 As an administrator, I want to be able to remove images.
 * US 03.05.01 As an administrator, I want to be able to browse profiles.
 
 ___
 ## Admin QR Code
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/UI_Mockups/Admin/admin_qrCodeListV2.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Admin/admin_qrCodeEdit_v3.png)
 * US 03.03.02 As an administrator, I want to be able to remove hashed QR code data.

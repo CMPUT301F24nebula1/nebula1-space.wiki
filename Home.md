@@ -8,4 +8,6 @@ Welcome to the nebula1-space wiki!
 
 * [CRC Cards](https://github.com/CMPUT301F24nebula1/nebula1-space/tree/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/crc%20card)
 
+### Project Part 4 -- Final Checkpoint
+
 * [Java Doc](https://cmput301f24nebula1.github.io/nebula1-space/com/example/cmput301project/model/package-summary.html)

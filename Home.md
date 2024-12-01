@@ -11,6 +11,8 @@ This is CMPUT 301 F24 Project Team nebula1.
 
 * [CRC Cards](https://github.com/CMPUT301F24nebula1/nebula1-space/tree/f5843ad64346d4e0a4af3d696cb455fb9f7719ab/crc%20card)
 
+* [Object-Oriented Design: UML](https://github.com/CMPUT301F24nebula1/nebula1-space/wiki/UML)
+
 * [Java Doc](https://cmput301f24nebula1.github.io/nebula1-space/com/example/cmput301project/model/package-summary.html)
 
 * [Sprint Planning and Reviews]()

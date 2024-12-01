@@ -1,7 +1,8 @@
 Welcome to the nebula1-space wiki!
+
 This is CMPUT 301 F24 Project Team nebula1.
 
-### Deliverables
+## Deliverables
 
 * [Project Backlog (pdf)](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/08a7cd61279d520c9b8275dd0f59380e6df2523f/doc/Product%20Backlog.pdf)
 

@@ -13,4 +13,6 @@ This is CMPUT 301 F24 Project Team nebula1.
 
 * [Java Doc](https://cmput301f24nebula1.github.io/nebula1-space/com/example/cmput301project/model/package-summary.html)
 
+* [Sprint Notes]()
+
 * [Test Results](https://github.com/CMPUT301F24nebula1/nebula1-space/wiki/Test-results)

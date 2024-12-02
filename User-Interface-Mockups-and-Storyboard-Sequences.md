@@ -114,7 +114,7 @@ ___
 
 ___
 ## Admin Image Edit
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Admin/admin_imageEdit_v3.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Admin/admin_imagesV4.png)
 * US 03.03.01 As an administrator, I want to be able to remove images.
 * US 03.06.01 As an administrator, I want to be able to browse images.
 

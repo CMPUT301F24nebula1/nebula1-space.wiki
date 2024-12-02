@@ -2,6 +2,8 @@
 
 Tests are supposed to run with a local firebase emulator, data are reset before each test to avoid inconsistency.
 
+Firestore port is 8080, Storage port is 9199, host is "10.0.2.2".
+
 ### UserStoryTests
 
 

@@ -1,6 +1,8 @@
 # Storyboard
 
 Right click to download the image for easier viewing in an enlarged format.
+
+
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/StoryBoards/half-way_check_point%20v4.png)
 ___
 

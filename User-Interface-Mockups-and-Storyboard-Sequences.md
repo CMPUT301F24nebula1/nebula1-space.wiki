@@ -11,7 +11,7 @@ ___
 * US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password.
 ___
 ## Profile
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Entrant/Entrant_Profile_v3.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Entrant/Entrant_Profile_v4.png)
 * US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app.
 * US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile.
 * US 01.03.01 As an entrant I want to upload a profile picture for a more personalized experience.

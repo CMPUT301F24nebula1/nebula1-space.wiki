@@ -11,3 +11,6 @@ Tests are supposed to run with a local firebase emulator, data are reset before 
 
 
 ![image](https://github.com/user-attachments/assets/475bcba6-d811-4a20-aaa2-545c2957cf07)
+
+![](
+![image](https://github.com/user-attachments/assets/a0262784-862f-4b5b-9188-471b48cd5f1f)

@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/doc/CMPUT301_UML.png)
+![image](https://github.com/user-attachments/assets/6bcf43c6-e320-41c7-b052-5d707271f0f5)

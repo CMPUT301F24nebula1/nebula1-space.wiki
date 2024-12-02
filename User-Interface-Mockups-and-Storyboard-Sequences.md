@@ -50,8 +50,8 @@ ___
 * US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
 
 ___
-## Event Edit
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_EventEdit_v4.png)
+## Add Event
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Organizer/Organizer_EventEdit_v5.png)
 * US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
 * US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database event edit
 * US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list.

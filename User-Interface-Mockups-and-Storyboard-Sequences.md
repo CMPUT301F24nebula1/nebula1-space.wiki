@@ -19,7 +19,7 @@ ___
 * US 01.03.03 As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.
 ___
 ## Class View
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Entrant/Entrant_ClassView_v5.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Entrant/Entrant_ClassView_v6.png)
 * US 01.01.01 As an entrant, I want to join the waiting list for a specific event.
 * US 01.01.02 As an entrant, I want to leave the waiting list for a specific event.
 * US 01.04.01 As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery).

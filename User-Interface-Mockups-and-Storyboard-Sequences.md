@@ -70,11 +70,6 @@ ___
 * US 02.01.03 As an organizer, I want to create and manage my facility profile.
 
 ___
-## Edit Facility
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_FacilityEdit_v2.png)
-* US 02.01.03 As an organizer, I want to create and manage my facility profile.
-
-___
 ## Organizer Homepage
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_Homepage_v2.png)
 * US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.

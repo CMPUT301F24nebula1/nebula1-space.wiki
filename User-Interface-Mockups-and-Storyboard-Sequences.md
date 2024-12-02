@@ -41,7 +41,7 @@ ___
 
 # Organizer
 ## Event View
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_EventView_v2.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Organizer/Organizer_EventView_v3.png)
 * US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list 
 
 ___

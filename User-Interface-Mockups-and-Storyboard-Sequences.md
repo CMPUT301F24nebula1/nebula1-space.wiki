@@ -66,7 +66,7 @@ ___
 
 ___
 ## Facility Homepage
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Organizer/Organizer_FacilityList_v2.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Organizer/Organizer_FacilityHomepage_v1.png)
 * US 02.01.03 As an organizer, I want to create and manage my facility profile.
 
 ___

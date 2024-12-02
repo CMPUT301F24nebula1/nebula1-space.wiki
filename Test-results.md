@@ -22,4 +22,5 @@ Tests are supposed to run with a local firebase emulator, data are reset before 
 
 
 ### AdminTests
+![image](https://github.com/user-attachments/assets/00ac0967-035c-4116-b7f5-6b2072fdebfd)
 

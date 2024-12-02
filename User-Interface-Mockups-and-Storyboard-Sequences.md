@@ -103,7 +103,8 @@ ___
 
 ___
 ## Admin Homepage
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Admin/admin_homepage_v3.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Admin/admin_homepageV4.png)
+
 
 ___
 ## Admin Event Edit

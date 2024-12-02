@@ -15,3 +15,11 @@ Tests are supposed to run with a local firebase emulator, data are reset before 
 
 ### moreUserStoryTests
 ![image](https://github.com/user-attachments/assets/a0262784-862f-4b5b-9188-471b48cd5f1f)
+
+
+### ScanQrTest
+![image](https://github.com/user-attachments/assets/0b0c7565-373b-44ed-972d-a84773a34004)
+
+
+### AdminTests
+

@@ -33,7 +33,7 @@ ___
 * No user story exactly corresponding to this one, while it's necessary to enhance the experience for an entrant.
 ___
 ## Lottery Notification
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Entrant/Entrant_Profile_v3.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Entrant/Entrant_LotteryNotification_v2.png)
 * US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
 * US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
 * US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.

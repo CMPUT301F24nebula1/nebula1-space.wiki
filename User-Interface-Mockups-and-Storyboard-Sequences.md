@@ -127,5 +127,5 @@ ___
 
 ___
 ## Admin QR Code
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Admin/admin_qrCodeEdit_v3.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Admin/admin_qrCodeV4.png)
 * US 03.03.02 As an administrator, I want to be able to remove hashed QR code data.

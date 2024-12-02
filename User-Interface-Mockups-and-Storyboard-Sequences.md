@@ -1,4 +1,5 @@
 # Storyboard
+![download the storyboard to enlarge easily](https://github.com/CMPUT301F24nebula1/nebula1-space/raw/main/StoryBoards/half-way_check_point%20v4.png)
 ![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/StoryBoards/half-way_check_point%20v4.png)
 ___
 

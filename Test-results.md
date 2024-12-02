@@ -14,6 +14,10 @@ Firestore port is 8080, Storage port is 9199, host is "10.0.2.2".
 
 ![image](https://github.com/user-attachments/assets/475bcba6-d811-4a20-aaa2-545c2957cf07)
 
+### TestNavigateToManageEvent
+![image](https://github.com/user-attachments/assets/839ec973-2905-484f-a24e-d572aa9fcbb2)
+
+
 
 ### moreUserStoryTests
 ![image](https://github.com/user-attachments/assets/a0262784-862f-4b5b-9188-471b48cd5f1f)

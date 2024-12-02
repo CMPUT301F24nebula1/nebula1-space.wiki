@@ -31,3 +31,28 @@ Firestore port is 8080, Storage port is 9199, host is "10.0.2.2".
 ### AdminTests
 ![image](https://github.com/user-attachments/assets/00ac0967-035c-4116-b7f5-6b2072fdebfd)
 
+
+## Unit Test results
+
+As specified in the deliverables, we did't test firebase related parts, while most controllers are interacting with firebase.
+
+### EntrantTests
+![image](https://github.com/user-attachments/assets/aceb2068-7b7c-468d-9654-57174ed428dd)
+
+
+### EventTests
+![image](https://github.com/user-attachments/assets/ce5d718f-c7c9-4712-ae9f-dafb480fb2df)
+
+
+### NotificationTest
+![image](https://github.com/user-attachments/assets/6c0c30ec-10cb-4563-8c7e-ecf750d108af)
+
+
+### OrganizerTests
+![image](https://github.com/user-attachments/assets/482efc6c-9bd7-4e71-b2b0-3fd518b7f6a2)
+
+
+### UserTest
+![image](https://github.com/user-attachments/assets/7d3ee2d8-5612-416f-87b2-87aad26d66bd)
+
+

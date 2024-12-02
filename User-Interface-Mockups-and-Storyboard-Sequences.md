@@ -120,7 +120,7 @@ ___
 
 ___
 ## Admin Profile
-![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/main/UI_Mockups/Admin/admin_profileEdit_v3.png)
+![](https://github.com/CMPUT301F24nebula1/nebula1-space/blob/newMain/UI_Mockups/Admin/admin_profilesV4.png)
 * US 03.02.01 As an administrator, I want to be able to remove profiles.
 * US 03.03.01 As an administrator, I want to be able to remove images.
 * US 03.05.01 As an administrator, I want to be able to browse profiles.
